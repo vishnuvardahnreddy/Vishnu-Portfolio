@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@source not "../_backup";
+
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-carbon: #14171a;
+  --color-stone: #5c656c;
+  --color-stream: #c9d0d5;
+  --color-tile: #f5f6f7;
+  --color-rule: #e3e6e8;
+
+  --font-sans: var(--font-hanken), sans-serif;
+}
